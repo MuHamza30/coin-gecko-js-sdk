@@ -29,7 +29,7 @@
     "trailingComma": "es5",
     "quoteProps": "preserve"
   },
-  "name": "coin-gecko-sdk",
+  "name": "coin_gecko_api",
   "description": "CoinGecko Public API V3 provides comprehensive cryptocurrency market data including real-time prices, market caps, trading volumes, exchange information, and historical charts for thousands of cryptocurrencies across multiple currencies and asset platforms.",
   "author": {
     "name": "Muhammad Hamza Shahzad",

@@ -14,7 +14,7 @@ The following parameters are configurable for the API Client:
 The API client can be initialized as follows:
 
 ```ts
-import { Client } from 'coin-gecko-sdk';
+import { Client } from 'coin_gecko_api';
 
 const client = new Client({
   apiKeyAuthCredentials: {

@@ -22,7 +22,7 @@ Documentation for accessing and setting credentials for apiKeyQueryParam.
 You must provide credentials in the client as shown in the following code snippet.
 
 ```ts
-import { Client } from 'coin-gecko-sdk';
+import { Client } from 'coin_gecko_api';
 
 const client = new Client({
   apiKeyQueryParamCredentials: {

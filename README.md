@@ -6,10 +6,10 @@
 Run the following command from your project directory to install the package from npm:
 
 ```bash
-npm install coin-gecko-sdk@1.0.0
+npm install coin_gecko_api@1.0.0
 ```
 
-For additional package details, see the [Npm page for the coin-gecko-sdk@1.0.0 npm](https://www.npmjs.com/package/coin-gecko-sdk/v/1.0.0).
+For additional package details, see the [Npm page for the coin_gecko_api@1.0.0 npm](https://www.npmjs.com/package/coin_gecko_api/v/1.0.0).
 
 ## Test the SDK
 
@@ -44,7 +44,7 @@ The following parameters are configurable for the API Client:
 The API client can be initialized as follows:
 
 ```ts
-import { Client } from 'coin-gecko-sdk';
+import { Client } from 'coin_gecko_api';
 
 const client = new Client({
   apiKeyAuthCredentials: {
